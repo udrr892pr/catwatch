@@ -2793,7 +2793,7 @@
     },
     "USGS-us6000ucfm": {
       "intensity": "Magnitude 6.7; depth 125 km",
-      "last_seen": "2026-12-11 00:52 UTC",
+      "last_seen": "2026-12-11 15:56 UTC",
       "latest_update": "2026-12-07 16:30 UTC",
       "name": "M6.7 earthquake \u2013 7 km ENE of Carhuamayo, Peru",
       "peril": "Earthquake",
@@ -2807,7 +2807,7 @@
     },
     "USGS-us6000ucij": {
       "intensity": "Magnitude 6.8; depth 132.055 km",
-      "last_seen": "2026-12-11 00:52 UTC",
+      "last_seen": "2026-12-11 15:56 UTC",
       "latest_update": "2026-11-22 10:46 UTC",
       "name": "M6.8 earthquake \u2013 105 km NE of Lospalos, Timor Leste",
       "peril": "Earthquake",
@@ -2821,7 +2821,7 @@
     },
     "USGS-us6000ucly": {
       "intensity": "Magnitude 5.9; depth 10 km",
-      "last_seen": "2026-12-11 00:52 UTC",
+      "last_seen": "2026-12-11 15:56 UTC",
       "latest_update": "2026-11-22 10:52 UTC",
       "name": "M5.9 earthquake \u2013 238 km SW of Yanglong, China",
       "peril": "Earthquake",
@@ -2835,7 +2835,7 @@
     },
     "USGS-us6000ucvm": {
       "intensity": "Magnitude 6.5; depth 598 km",
-      "last_seen": "2026-12-11 00:52 UTC",
+      "last_seen": "2026-12-11 15:56 UTC",
       "latest_update": "2026-12-08 00:33 UTC",
       "name": "M6.5 earthquake \u2013 Vanuatu region",
       "peril": "Earthquake",
@@ -2849,7 +2849,7 @@
     },
     "USGS-us6000ud6h": {
       "intensity": "Magnitude 6.4; depth 10 km",
-      "last_seen": "2026-12-11 00:52 UTC",
+      "last_seen": "2026-12-11 15:56 UTC",
       "latest_update": "2026-11-25 11:14 UTC",
       "name": "M6.4 earthquake \u2013 Mauritius - Reunion region",
       "peril": "Earthquake",
@@ -2863,7 +2863,7 @@
     },
     "USGS-us6000ue3p": {
       "intensity": "Magnitude 6.7; depth 191 km",
-      "last_seen": "2026-12-11 00:52 UTC",
+      "last_seen": "2026-12-11 15:56 UTC",
       "latest_update": "2026-11-29 13:21 UTC",
       "name": "M6.7 earthquake \u2013 62 km NNW of Yelizovo, Russia",
       "peril": "Earthquake",
@@ -2877,8 +2877,8 @@
     },
     "USGS-us6000uee5": {
       "intensity": "Magnitude 7.4; depth 10 km",
-      "last_seen": "2026-12-11 00:52 UTC",
-      "latest_update": "2026-12-10 03:17 UTC",
+      "last_seen": "2026-12-11 15:56 UTC",
+      "latest_update": "2026-12-11 03:17 UTC",
       "name": "M7.4 earthquake \u2013 295 km ESE of Attu Station, Alaska",
       "peril": "Earthquake",
       "region": "295 km ESE of Attu Station, Alaska",
@@ -2891,7 +2891,7 @@
     },
     "USGS-us6000uei4": {
       "intensity": "Magnitude 6.8; depth 127 km",
-      "last_seen": "2026-12-11 00:52 UTC",
+      "last_seen": "2026-12-11 15:56 UTC",
       "latest_update": "2026-12-10 22:56 UTC",
       "name": "M6.8 earthquake \u2013 3 km S of Nueva Palestina, Mexico",
       "peril": "Earthquake",
@@ -2905,7 +2905,7 @@
     },
     "USGS-us6000ufsm": {
       "intensity": "Magnitude 6.4; depth 571 km",
-      "last_seen": "2026-12-11 00:52 UTC",
+      "last_seen": "2026-12-11 15:56 UTC",
       "latest_update": "2026-12-05 22:24 UTC",
       "name": "M6.4 earthquake \u2013 Fiji region",
       "peril": "Earthquake",
@@ -3255,7 +3255,7 @@
     },
     "USGS-us7000tymu": {
       "intensity": "Magnitude 6.6; depth 68 km",
-      "last_seen": "2026-12-11 00:52 UTC",
+      "last_seen": "2026-12-11 15:56 UTC",
       "latest_update": "2026-12-09 22:58 UTC",
       "name": "M6.6 earthquake \u2013 149 km WSW of Tual, Indonesia",
       "peril": "Earthquake",
@@ -3269,6 +3269,6 @@
     }
   },
   "initialized": true,
-  "last_run": "2026-12-11 00:52 UTC",
+  "last_run": "2026-12-11 15:56 UTC",
   "schema_version": 4
 }
