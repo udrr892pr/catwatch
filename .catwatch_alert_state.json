@@ -301,7 +301,7 @@
     },
     "GDACS-earthquake-1583419": {
       "intensity": "On 12/19/2026 9:36:22 PM, an earthquake occurred in Turkey potentially affecting 50 thousand (in MMI>=VII). The earthquake had Magnitude 5.8M, Depth:10km.",
-      "last_seen": "2026-12-20 05:47 UTC",
+      "last_seen": "2026-12-20 11:23 UTC",
       "latest_update": "2026-12-19 21:57 UTC",
       "name": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
       "peril": "Earthquake",
@@ -2807,7 +2807,7 @@
     },
     "USGS-us6000ucfm": {
       "intensity": "Magnitude 6.7; depth 125 km",
-      "last_seen": "2026-12-20 05:47 UTC",
+      "last_seen": "2026-12-20 11:23 UTC",
       "latest_update": "2026-12-14 00:19 UTC",
       "name": "M6.7 earthquake \u2013 13 km NE of Carhuamayo, Peru",
       "peril": "Earthquake",
@@ -2821,7 +2821,7 @@
     },
     "USGS-us6000ucij": {
       "intensity": "Magnitude 6.8; depth 128.67 km",
-      "last_seen": "2026-12-20 05:47 UTC",
+      "last_seen": "2026-12-20 11:23 UTC",
       "latest_update": "2026-12-17 17:47 UTC",
       "name": "M6.8 earthquake \u2013 102 km NE of Lospalos, Timor Leste",
       "peril": "Earthquake",
@@ -2835,7 +2835,7 @@
     },
     "USGS-us6000ucly": {
       "intensity": "Magnitude 5.7; depth 10 km",
-      "last_seen": "2026-12-20 05:47 UTC",
+      "last_seen": "2026-12-20 11:23 UTC",
       "latest_update": "2026-12-16 07:31 UTC",
       "name": "M5.7 earthquake \u2013 239 km SW of Yanglong, China",
       "peril": "Earthquake",
@@ -2849,7 +2849,7 @@
     },
     "USGS-us6000ucvm": {
       "intensity": "Magnitude 6.5; depth 598 km",
-      "last_seen": "2026-12-20 05:47 UTC",
+      "last_seen": "2026-12-20 11:23 UTC",
       "latest_update": "2026-12-08 00:33 UTC",
       "name": "M6.5 earthquake \u2013 Vanuatu region",
       "peril": "Earthquake",
@@ -2863,7 +2863,7 @@
     },
     "USGS-us6000ud6h": {
       "intensity": "Magnitude 6.4; depth 10 km",
-      "last_seen": "2026-12-20 05:47 UTC",
+      "last_seen": "2026-12-20 11:23 UTC",
       "latest_update": "2026-12-16 21:15 UTC",
       "name": "M6.4 earthquake \u2013 Mauritius - Reunion region",
       "peril": "Earthquake",
@@ -2877,7 +2877,7 @@
     },
     "USGS-us6000ue3p": {
       "intensity": "Magnitude 6.7; depth 191 km",
-      "last_seen": "2026-12-20 05:47 UTC",
+      "last_seen": "2026-12-20 11:23 UTC",
       "latest_update": "2026-11-29 13:21 UTC",
       "name": "M6.7 earthquake \u2013 62 km NNW of Yelizovo, Russia",
       "peril": "Earthquake",
@@ -2891,7 +2891,7 @@
     },
     "USGS-us6000uee5": {
       "intensity": "Magnitude 7.4; depth 10 km",
-      "last_seen": "2026-12-20 05:47 UTC",
+      "last_seen": "2026-12-20 11:23 UTC",
       "latest_update": "2026-12-19 10:01 UTC",
       "name": "M7.4 earthquake \u2013 295 km ESE of Attu Station, Alaska",
       "peril": "Earthquake",
@@ -2905,7 +2905,7 @@
     },
     "USGS-us6000uei4": {
       "intensity": "Magnitude 6.8; depth 127 km",
-      "last_seen": "2026-12-20 05:47 UTC",
+      "last_seen": "2026-12-20 11:23 UTC",
       "latest_update": "2026-12-10 22:56 UTC",
       "name": "M6.8 earthquake \u2013 3 km S of Nueva Palestina, Mexico",
       "peril": "Earthquake",
@@ -2919,7 +2919,7 @@
     },
     "USGS-us6000ufsm": {
       "intensity": "Magnitude 6.4; depth 571 km",
-      "last_seen": "2026-12-20 05:47 UTC",
+      "last_seen": "2026-12-20 11:23 UTC",
       "latest_update": "2026-12-19 05:49 UTC",
       "name": "M6.4 earthquake \u2013 Fiji region",
       "peril": "Earthquake",
@@ -3283,7 +3283,7 @@
     },
     "USGS-us7000u727": {
       "intensity": "Magnitude 7.1; depth 79.744 km",
-      "last_seen": "2026-12-20 05:47 UTC",
+      "last_seen": "2026-12-20 11:23 UTC",
       "latest_update": "2026-12-19 15:39 UTC",
       "name": "M7.1 earthquake \u2013 East of Hokkaido, Japan",
       "peril": "Earthquake",
@@ -3297,7 +3297,7 @@
     },
     "USGS-us7000u7bn": {
       "intensity": "Magnitude 5.8; depth 10 km",
-      "last_seen": "2026-12-20 05:47 UTC",
+      "last_seen": "2026-12-20 11:23 UTC",
       "latest_update": "2026-12-20 04:55 UTC",
       "name": "M5.8 earthquake \u2013 34 km ESE of Erci\u015f, Turkey",
       "peril": "Earthquake",
@@ -3311,6 +3311,6 @@
     }
   },
   "initialized": true,
-  "last_run": "2026-12-20 05:47 UTC",
+  "last_run": "2026-12-20 11:23 UTC",
   "schema_version": 4
 }
