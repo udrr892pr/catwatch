@@ -2877,7 +2877,7 @@
     },
     "USGS-us6000ue3p": {
       "intensity": "Magnitude 6.7; depth 191 km",
-      "last_seen": "2026-12-25 00:09 UTC",
+      "last_seen": "2026-12-25 05:51 UTC",
       "latest_update": "2026-12-22 19:13 UTC",
       "name": "M6.7 earthquake \u2013 60 km NNW of Yelizovo, Russia",
       "peril": "Earthquake",
@@ -2891,8 +2891,8 @@
     },
     "USGS-us6000uee5": {
       "intensity": "Magnitude 7.4; depth 10 km",
-      "last_seen": "2026-12-25 00:09 UTC",
-      "latest_update": "2026-12-22 03:17 UTC",
+      "last_seen": "2026-12-25 05:51 UTC",
+      "latest_update": "2026-12-25 03:17 UTC",
       "name": "M7.4 earthquake \u2013 274 km ESE of Attu Station, Alaska",
       "peril": "Earthquake",
       "region": "274 km ESE of Attu Station, Alaska",
@@ -2905,7 +2905,7 @@
     },
     "USGS-us6000uei4": {
       "intensity": "Magnitude 6.8; depth 127 km",
-      "last_seen": "2026-12-25 00:09 UTC",
+      "last_seen": "2026-12-25 05:51 UTC",
       "latest_update": "2026-12-10 22:56 UTC",
       "name": "M6.8 earthquake \u2013 3 km S of Nueva Palestina, Mexico",
       "peril": "Earthquake",
@@ -2919,7 +2919,7 @@
     },
     "USGS-us6000ufsm": {
       "intensity": "Magnitude 6.4; depth 571 km",
-      "last_seen": "2026-12-25 00:09 UTC",
+      "last_seen": "2026-12-25 05:51 UTC",
       "latest_update": "2026-12-19 05:49 UTC",
       "name": "M6.4 earthquake \u2013 Fiji region",
       "peril": "Earthquake",
@@ -3283,7 +3283,7 @@
     },
     "USGS-us7000u727": {
       "intensity": "Magnitude 7.1; depth 79.744 km",
-      "last_seen": "2026-12-25 00:09 UTC",
+      "last_seen": "2026-12-25 05:51 UTC",
       "latest_update": "2026-12-21 01:44 UTC",
       "name": "M7.1 earthquake \u2013 East of Hokkaido, Japan",
       "peril": "Earthquake",
@@ -3297,7 +3297,7 @@
     },
     "USGS-us7000u7bn": {
       "intensity": "Magnitude 5.8; depth 10 km",
-      "last_seen": "2026-12-25 00:09 UTC",
+      "last_seen": "2026-12-25 05:51 UTC",
       "latest_update": "2026-12-23 18:14 UTC",
       "name": "M5.8 earthquake \u2013 34 km ESE of Erci\u015f, Turkey",
       "peril": "Earthquake",
@@ -3311,6 +3311,6 @@
     }
   },
   "initialized": true,
-  "last_run": "2026-12-25 00:09 UTC",
+  "last_run": "2026-12-25 05:51 UTC",
   "schema_version": 4
 }
