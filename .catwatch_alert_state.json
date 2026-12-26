@@ -313,6 +313,20 @@
       "tier_rank": 3,
       "update_key": "GDACS | Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII). | Earthquake | Orange | P2 | On 12/19/2026 9:36:22 PM, an earthquake occurred in Turkey potentially affecting 50 thousand (in MMI>=VII). The earthquake had Magnitude 5.8M, Depth:10km."
     },
+    "GDACS-earthquake-1584449": {
+      "intensity": "On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km.",
+      "last_seen": "2026-12-26 09:52 UTC",
+      "latest_update": "2026-12-26 09:18 UTC",
+      "name": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+      "peril": "Earthquake",
+      "region": "China",
+      "severity": "Orange",
+      "severity_rank": 4,
+      "source": "GDACS",
+      "tier": "P2",
+      "tier_rank": 3,
+      "update_key": "GDACS | Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km. | Earthquake | Orange | P2 | On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km."
+    },
     "GDACS-flood-1104051": {
       "intensity": "On 25/07/2026, a flood started in China, lasting until 28/07/2026 (last update). The flood caused 10 deaths and 801000 displaced .",
       "last_seen": "2026-07-31 10:13 UTC",
@@ -2877,7 +2891,7 @@
     },
     "USGS-us6000ue3p": {
       "intensity": "Magnitude 6.7; depth 191 km",
-      "last_seen": "2026-12-26 03:11 UTC",
+      "last_seen": "2026-12-26 09:52 UTC",
       "latest_update": "2026-12-22 19:13 UTC",
       "name": "M6.7 earthquake \u2013 60 km NNW of Yelizovo, Russia",
       "peril": "Earthquake",
@@ -2891,8 +2905,8 @@
     },
     "USGS-us6000uee5": {
       "intensity": "Magnitude 7.4; depth 10 km",
-      "last_seen": "2026-12-26 03:11 UTC",
-      "latest_update": "2026-12-25 03:17 UTC",
+      "last_seen": "2026-12-26 09:52 UTC",
+      "latest_update": "2026-12-26 08:31 UTC",
       "name": "M7.4 earthquake \u2013 274 km ESE of Attu Station, Alaska",
       "peril": "Earthquake",
       "region": "274 km ESE of Attu Station, Alaska",
@@ -2905,7 +2919,7 @@
     },
     "USGS-us6000uei4": {
       "intensity": "Magnitude 6.8; depth 127 km",
-      "last_seen": "2026-12-26 03:11 UTC",
+      "last_seen": "2026-12-26 09:52 UTC",
       "latest_update": "2026-12-25 16:14 UTC",
       "name": "M6.8 earthquake \u2013 3 km S of Nueva Palestina, Mexico",
       "peril": "Earthquake",
@@ -2919,7 +2933,7 @@
     },
     "USGS-us6000ufsm": {
       "intensity": "Magnitude 6.4; depth 571 km",
-      "last_seen": "2026-12-26 03:11 UTC",
+      "last_seen": "2026-12-26 09:52 UTC",
       "latest_update": "2026-12-19 05:49 UTC",
       "name": "M6.4 earthquake \u2013 Fiji region",
       "peril": "Earthquake",
@@ -3283,7 +3297,7 @@
     },
     "USGS-us7000u727": {
       "intensity": "Magnitude 7.1; depth 79.744 km",
-      "last_seen": "2026-12-26 03:11 UTC",
+      "last_seen": "2026-12-26 09:52 UTC",
       "latest_update": "2026-12-25 16:07 UTC",
       "name": "M7.1 earthquake \u2013 East of Hokkaido, Japan",
       "peril": "Earthquake",
@@ -3297,7 +3311,7 @@
     },
     "USGS-us7000u7bn": {
       "intensity": "Magnitude 5.8; depth 10 km",
-      "last_seen": "2026-12-26 03:11 UTC",
+      "last_seen": "2026-12-26 09:52 UTC",
       "latest_update": "2026-12-23 18:14 UTC",
       "name": "M5.8 earthquake \u2013 34 km ESE of Erci\u015f, Turkey",
       "peril": "Earthquake",
@@ -3311,6 +3325,6 @@
     }
   },
   "initialized": true,
-  "last_run": "2026-12-26 03:11 UTC",
+  "last_run": "2026-12-26 09:52 UTC",
   "schema_version": 4
 }
