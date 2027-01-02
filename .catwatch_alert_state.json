@@ -2933,7 +2933,7 @@
     },
     "USGS-us6000ufsm": {
       "intensity": "Magnitude 6.4; depth 571 km",
-      "last_seen": "2027-01-01 21:45 UTC",
+      "last_seen": "2027-01-02 02:14 UTC",
       "latest_update": "2026-12-19 05:49 UTC",
       "name": "M6.4 earthquake \u2013 Fiji region",
       "peril": "Earthquake",
@@ -3297,7 +3297,7 @@
     },
     "USGS-us7000u727": {
       "intensity": "Magnitude 7.1; depth 79.744 km",
-      "last_seen": "2027-01-01 21:45 UTC",
+      "last_seen": "2027-01-02 02:14 UTC",
       "latest_update": "2026-12-31 07:22 UTC",
       "name": "M7.1 earthquake \u2013 East of Hokkaido, Japan",
       "peril": "Earthquake",
@@ -3311,7 +3311,7 @@
     },
     "USGS-us7000u7bn": {
       "intensity": "Magnitude 5.8; depth 10 km",
-      "last_seen": "2027-01-01 21:45 UTC",
+      "last_seen": "2027-01-02 02:14 UTC",
       "latest_update": "2026-12-23 18:14 UTC",
       "name": "M5.8 earthquake \u2013 34 km ESE of Erci\u015f, Turkey",
       "peril": "Earthquake",
@@ -3325,6 +3325,6 @@
     }
   },
   "initialized": true,
-  "last_run": "2027-01-01 21:45 UTC",
+  "last_run": "2027-01-02 02:14 UTC",
   "schema_version": 4
 }
